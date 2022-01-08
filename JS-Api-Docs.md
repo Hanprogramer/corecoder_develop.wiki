@@ -45,7 +45,7 @@ getProjectPath(str moduleFolderName, str ProjectName) : Get a cross platform ext
 addTemplate(obj) : Adds a template to the project creation dialog
 
 Example code:
-
+```
  var emptyTemplate = {
 
  "name":"Empty Project",
@@ -85,7 +85,7 @@ Example code:
  };
 
  CoreCoder.addTemplate(emptyTemplate);
-
+```
 FileIO:
 =======
 
@@ -113,12 +113,4 @@ writeFileAsync(str path): write file asynchronously and returning a promise
 
 Notes:
 
-\*You can’t use import or require (due to the script is read without any location context)
-
-RED - unimplemented
-
-BLACK - just ideas
-
-ORANGE - done but haven't tested on mobile
-
-GREEN - done and tested
+\*You can’t use import or require (due to the script is read without any location context) (but this is also untested)
